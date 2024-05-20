@@ -76,9 +76,9 @@ Bienvenue sur une API proposant des données en temps réel sur les bus de l'agg
 ### Dynamiques
 
 - #### **nextBusesStop**
-  - **Description**: Récupère les prochains bus à un arrêt
+  - **Description**: Récupère les prochains bus à un arrêt (optionnel: date au format timestamp)
   - **Méthode**: GET
-  - **Endpoint**: `/stops/:stopId/nextBuses`
+  - **Endpoint**: `/stops/:stopId/nextBuses/:date`
 
 - #### **gtfs-rt**
   - **Description**: Récupère les données GTFS-RT brutes et les converti en JSON
